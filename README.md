@@ -60,8 +60,10 @@ No server-side runtime or Node build step is required.
 Supported status values currently used:
 
 - `full_text_recovered`
+- `partial_text_recovered`
 - `metadata_and_partial_text_recovered`
 - `links_recovered_content_pending`
+- `link_only_source_unavailable`
 
 Preserve original spelling, punctuation, author attribution and paragraph sequence. Do not silently normalize Tamil text. When duplicate candidates are found, compare the complete source text before merging. If content differs, retain both versions and document the relationship.
 
@@ -77,3 +79,22 @@ Preserve original spelling, punctuation, author attribution and paragraph sequen
 ## Project principle
 
 Restore faithfully first. Phase 2 expansion is out of scope for this build.
+
+
+## Restoration update — current pass
+
+- Public brand: **e-Theni**; original magazine identity: **தேனீ**.
+- Added partial, source-derived excerpts for ten Wix articles. These are explicitly labelled as excerpts and are not presented as complete works.
+- Expanded the poetry index into 14 individually tracked poem records, preserving the titles and author attributions shown on the original Wix poetry page.
+- The linked Classic Google Sites poetry URLs currently return inaccessible errors through the available retrieval route. Their text remains unrecovered and has not been fabricated.
+- Continue checking the original Wix and Google Sites sources, including linked novel and film-review material, before declaring restoration complete.
+
+
+## Restoration update — 29 December 2026
+
+This update adds the newly recovered Wix story **உறைந்த உறவுகள்**, the original About-page historical text, the legacy recommended-links directory, and all 15 titles listed on the original novel page. The novel records are catalogue entries only: linked Google Docs could not be read in this pass, and external publication records are not treated as recovered full text.
+
+New data files: `data/about-original.json` and `data/legacy-links.json`. The master recovery register remains `data/recovery-inventory.csv`. All recovered content remains subject to final line-by-line comparison with the original source.
+
+
+Branding: public brand is **e-Theni**, tagline **இனிய தமிழ் இலக்கிய வலைதளம்**. The approved honeybee-reading-a-book artwork remains unchanged as the master logo.
