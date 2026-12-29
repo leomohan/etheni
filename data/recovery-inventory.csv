@@ -1,0 +1,24 @@
+source,legacy_section,title_or_destination,author,source_url,recovery_status,notes
+Wix,முகப்பு,Homepage,,https://maakimo.wixsite.com/etheni/,navigation_recovered,Homepage navigation and two image slots identified; original image assets still need retrieval
+Wix,சிறுகதை,வறண்ட இதயங்கள்,மோகன் கிருட்டிணமூர்த்தி,https://maakimo.wixsite.com/etheni/blank,full_text_recovered,Text captured in first build; compare against source before final sign-off
+Wix,சிறுகதை,பாகிஸ்தானிய கூடராத்தில் ஒர் இரவு,மோகன் கிருட்டிணமூர்த்தி,https://maakimo.wixsite.com/etheni/untitled-c1lyn,full_text_recovered,Text captured in first build; compare against source before final sign-off
+Wix,கட்டுரை,புத்தகம் படிக்கும் முறை - 1,மோகன் கிருட்டிணமூர்த்தி,https://maakimo.wixsite.com/etheni/untitled-cr25,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,கட்டுரை-2,புத்தகம் படிக்கும் முறை -2,மோகன் கிருட்டிணமூர்த்தி,https://maakimo.wixsite.com/etheni/2-c1zei,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,இலக்கியம்-3,சம்பராசுர போர்,முனைவர் மு. பழனியப்பன்,https://maakimo.wixsite.com/etheni/3-c2x3,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,இலக்கியம்-2,வள்ளுவச் செயல் நெறி,முனைவர் மு. பழனியப்பன்,https://maakimo.wixsite.com/etheni/2-c1eb8,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,இலக்கியம்-4,அகப்பாடல்களில் புறச் செய்திகள்,முனைவர் மு. பழனியப்பன்,https://maakimo.wixsite.com/etheni/4,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,இலக்கியம்-5,பெண்ணியத்தின் மூன்று நிலைகள்,முனைவர் மு. பழனியப்பன்,https://maakimo.wixsite.com/etheni/5-cifa,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,நினைவுகள்-2,தண்ணீர் பால் நினைவுபடுத்திய சம்பவம்,மோகன் கிருட்டிணமூர்த்தி,https://maakimo.wixsite.com/etheni/2-ck1r,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,நினைவுகள்-2,பஹ்ரைனில் ஒரு ப்ரேக்ஃபாஸ்ட்,மோகன் கிருட்டிணமூர்த்தி,https://maakimo.wixsite.com/etheni/2-c8xq,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,நினைவுகள்-3,கலை கழக போட்டி,மோகன் கிருட்டிணமூர்த்தி,https://maakimo.wixsite.com/etheni/3-c1ibd,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,நினைவுகள்-5,புதுக்குடி,மோகன் கிருட்டிணமூர்த்தி,https://maakimo.wixsite.com/etheni/5-cyno,metadata_and_partial_text_recovered,Full article body still to be recovered
+Wix,கவிதை,கவிதைத் தொகுப்பு — இணைப்புப் பட்டியல்,"திருமதி பத்மஜா பாலாஜி; எஸ்.எம். ஜுனைத் ஹஸனீ; மோகன் கிருட்டிணமூர்த்தி",https://maakimo.wixsite.com/etheni/untitled-cuwb,links_recovered_content_pending,Individual Google Sites works still need recovery
+Wix,புதினம்,Novel section,,https://maakimo.wixsite.com/etheni/untitled-cc15,section_found_content_pending,Destination reachable; article/novel listing needs extraction
+Wix,தொடர்பு,About/contact,,https://maakimo.wixsite.com/etheni/about,discovered_content_pending,Preserve original historical description and contact details after extraction
+Wix,தொடுப்பு,Recommended links,,https://maakimo.wixsite.com/etheni/top10,discovered_content_pending,External links need inventory and link validation
+Google Sites,Poetry,15 poetry pages,,https://sites.google.com/site/ethenisite/,discovered_not_exhaustively_recovered,Navigation reported in discovery; every linked work needs individual retrieval
+Google Sites,Literature,5 literary article pages,,https://sites.google.com/site/ethenisite/,discovered_not_exhaustively_recovered,Need individual URL and content inventory
+Google Sites,Stories,11 story-related pages,,https://sites.google.com/site/ethenisite/,discovered_not_exhaustively_recovered,Includes Sony-Gnani series; deduplicate against Wix
+Google Sites,Memories,5 memories pages,,https://sites.google.com/site/ethenisite/,discovered_not_exhaustively_recovered,Need individual URL and content inventory
+Google Sites,Film reviews,Film-review section,,https://sites.google.com/site/ethenisite/,discovered_not_exhaustively_recovered,Need individual URL and content inventory
+Google Sites,Novels,Novel section,,https://sites.google.com/site/ethenisite/,discovered_not_exhaustively_recovered,Need individual URL and content inventory
