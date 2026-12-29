@@ -1,0 +1,79 @@
+# THENI (தேனீ) — Phase 1 restoration build
+
+A lightweight, static HTML/CSS/JavaScript website prepared for Cloudflare Pages.
+
+## Current build scope
+
+This is the first working restoration build, not a declaration that the archive is complete. It includes:
+
+- A warm, colourful, light-only honeybee literary identity.
+- The newly generated Theni banner logo at `assets/images/theni-logo-banner.png`.
+- Responsive homepage and navigation.
+- Six planned literary categories.
+- Archive browsing, category filtering and client-side search.
+- Individual article pages driven by `data/articles.json`.
+- Source links and explicit recovery-status labels.
+- A recovery-status page and a historical timeline page.
+- Tamil Unicode content and Noto Tamil font loading with system fallbacks.
+
+## Important content-fidelity note
+
+Only two Wix stories currently have their complete text captured in this build: **வறண்ட இதயங்கள்** and **பாகிஸ்தானிய கூடராத்தில் ஒர் இரவு**. Other entries are catalogued with recovered titles/author details and source links, but their full text is not yet included. Their article pages explicitly say that full text is still being recovered. Do not remove these status labels until the source has been checked line by line.
+
+The original Wix navigation also exposes further literature and memories pages. The related Google Sites archive has not yet been exhaustively extracted. See `data/recovery-inventory.csv` for the current discovery register.
+
+## Local preview
+
+Because the site loads JSON with `fetch()`, preview it through a local HTTP server rather than opening `index.html` directly.
+
+With Python 3:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000>.
+
+## Cloudflare Pages deployment
+
+This is a plain static site; no build command is required.
+
+1. Create or select a Cloudflare Pages project.
+2. Upload the contents of this folder, or connect the Git repository containing it.
+3. For direct upload, use the folder containing `index.html` as the site root.
+4. For Git integration, set the build command to blank and the output directory to `/` (or the repository root, depending on the project layout).
+5. Deploy and test the homepage, archive, article pages and recovery page.
+
+No server-side runtime or Node build step is required.
+
+## Content data model
+
+`data/articles.json` is the canonical article catalogue. Each record includes:
+
+- `id`, `title`, optional `subtitle`
+- `author`
+- `category` and `legacySection`
+- `source` and `sourceUrl`
+- `status`
+- optional `body`, `featured`, and `notes`
+
+Supported status values currently used:
+
+- `full_text_recovered`
+- `metadata_and_partial_text_recovered`
+- `links_recovered_content_pending`
+
+Preserve original spelling, punctuation, author attribution and paragraph sequence. Do not silently normalize Tamil text. When duplicate candidates are found, compare the complete source text before merging. If content differs, retain both versions and document the relationship.
+
+## Next restoration tasks
+
+1. Exhaustively crawl every Wix navigation destination and all nested article links.
+2. Recover all individual Google Sites poetry, story, film-review and novel destinations.
+3. Recover images and other original assets where accessible and establish their provenance.
+4. Compare article bodies to identify exact duplicates and variant editions.
+5. Complete the inventory and update each recovery status.
+6. Run Tamil rendering, link, keyboard navigation and mobile layout checks.
+
+## Project principle
+
+Restore faithfully first. Phase 2 expansion is out of scope for this build.
