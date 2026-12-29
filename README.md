@@ -98,3 +98,7 @@ New data files: `data/about-original.json` and `data/legacy-links.json`. The mas
 
 
 Branding: public brand is **e-Theni**, tagline **இனிய தமிழ் இலக்கிய வலைதளம்**. The approved honeybee-reading-a-book artwork remains unchanged as the master logo.
+
+## Novel catalogue update
+
+The `நாவல்கள்` section uses the Amazon Kindle links supplied in `Tamil Novels.xlsx` as the current publication destinations; the obsolete Google Books URLs have been replaced. The catalogue contains the 15 titles from the historical Wix novel list plus the two additional titles in the spreadsheet. The listing for `மண் வாசம் மாறாத விளையாட்டுகள் வாழ்வியல் நெறிகள்` is retained with its spreadsheet genre value (`General`). These are publication links, not manuscript-text recovery records.
