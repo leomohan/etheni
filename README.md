@@ -102,3 +102,12 @@ Branding: public brand is **e-Theni**, tagline **இனிய தமிழ் �
 ## Novel catalogue update
 
 The `நாவல்கள்` section uses the Amazon Kindle links supplied in `Tamil Novels.xlsx` as the current publication destinations; the obsolete Google Books URLs have been replaced. The catalogue contains the 15 titles from the historical Wix novel list plus the two additional titles in the spreadsheet. The listing for `மண் வாசம் மாறாத விளையாட்டுகள் வாழ்வியல் நெறிகள்` is retained with its spreadsheet genre value (`General`). These are publication links, not manuscript-text recovery records.
+
+
+## Restoration operating decisions — 30 December 2026
+
+- The Wix archive (`https://maakimo.wixsite.com/etheni/`) is the authoritative source for historical content. The owner confirms that material formerly represented on Google Sites was recreated in Wix; Google Sites is historical provenance, not a separate recovery target.
+- Novels are catalogue/publication records linked to the Amazon editions supplied by the owner. They are not manuscript-text recovery tasks.
+- Historical film reviews are intentionally not being restored because they have aged. The `திரைப்பட விமர்சனம்` category now displays a fresh editorial message for forthcoming reviews of recent films.
+- The `புதிய படைப்புகள்` landing page is available at `new-writing.html`. New work by the site owner is credited as **மோகன் கிருட்டிணமூர்த்தி**. Guest work requires explicit contributor permission and confirmed attribution. No unpublished manuscript content has been fabricated or added.
+- The recovery-status page and its navigation links remain visible until restoration acceptance criteria are met. Remove the navigation link only after 100% restoration and final QA.
