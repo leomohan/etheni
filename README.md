@@ -18,9 +18,9 @@ This is the first working restoration build, not a declaration that the archive 
 
 ## Important content-fidelity note
 
-Only two Wix stories currently have their complete text captured in this build: **வறண்ட இதயங்கள்** and **பாகிஸ்தானிய கூடராத்தில் ஒர் இரவு**. Other entries are catalogued with recovered titles/author details and source links, but their full text is not yet included. Their article pages explicitly say that full text is still being recovered. Do not remove these status labels until the source has been checked line by line.
+The current catalogue contains 45 records: 7 full-text recoveries, 6 partial-text recoveries, 1 linked-content-pending record, 14 poems whose text remains unavailable, and 17 Amazon-published novel records. These statuses are intentionally explicit; do not promote an entry to full recovery until its complete ending and author credit have been verified against the source.
 
-The original Wix navigation also exposes further literature and memories pages. The related Google Sites archive has not yet been exhaustively extracted. See `data/recovery-inventory.csv` for the current discovery register.
+The Wix archive is the authoritative historical source. The owner confirms that material formerly represented on Google Sites was recreated in Wix, so Google Sites is retained as provenance rather than treated as a separate recovery target. See `data/recovery-inventory.csv` for the current recovery register.
 
 ## Local preview
 
@@ -102,3 +102,12 @@ Branding: public brand is **e-Theni**, tagline **இனிய தமிழ் �
 ## Novel catalogue update
 
 The `நாவல்கள்` section uses the Amazon Kindle links supplied in `Tamil Novels.xlsx` as the current publication destinations; the obsolete Google Books URLs have been replaced. The catalogue contains the 15 titles from the historical Wix novel list plus the two additional titles in the spreadsheet. The listing for `மண் வாசம் மாறாத விளையாட்டுகள் வாழ்வியல் நெறிகள்` is retained with its spreadsheet genre value (`General`). These are publication links, not manuscript-text recovery records.
+
+
+## Restoration operating decisions — 30 December 2026
+
+- The Wix archive (`https://maakimo.wixsite.com/etheni/`) is the authoritative source for historical content. The owner confirms that material formerly represented on Google Sites was recreated in Wix; Google Sites is historical provenance, not a separate recovery target.
+- Novels are catalogue/publication records linked to the Amazon editions supplied by the owner. They are not manuscript-text recovery tasks.
+- Historical film reviews are intentionally not being restored because they have aged. The `திரைப்பட விமர்சனம்` category now displays a fresh editorial message for forthcoming reviews of recent films.
+- The `புதிய படைப்புகள்` landing page is available at `new-writing.html`. New work by the site owner is credited as **மோகன் கிருட்டிணமூர்த்தி**. Guest work requires explicit contributor permission and confirmed attribution. No unpublished manuscript content has been fabricated or added.
+- The recovery-status page and its navigation links remain visible until restoration acceptance criteria are met. Remove the navigation link only after 100% restoration and final QA.
