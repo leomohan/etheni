@@ -18,9 +18,9 @@ This is the first working restoration build, not a declaration that the archive 
 
 ## Important content-fidelity note
 
-Only two Wix stories currently have their complete text captured in this build: **வறண்ட இதயங்கள்** and **பாகிஸ்தானிய கூடராத்தில் ஒர் இரவு**. Other entries are catalogued with recovered titles/author details and source links, but their full text is not yet included. Their article pages explicitly say that full text is still being recovered. Do not remove these status labels until the source has been checked line by line.
+The current catalogue contains 45 records: 7 full-text recoveries, 6 partial-text recoveries, 1 linked-content-pending record, 14 poems whose text remains unavailable, and 17 Amazon-published novel records. These statuses are intentionally explicit; do not promote an entry to full recovery until its complete ending and author credit have been verified against the source.
 
-The original Wix navigation also exposes further literature and memories pages. The related Google Sites archive has not yet been exhaustively extracted. See `data/recovery-inventory.csv` for the current discovery register.
+The Wix archive is the authoritative historical source. The owner confirms that material formerly represented on Google Sites was recreated in Wix, so Google Sites is retained as provenance rather than treated as a separate recovery target. See `data/recovery-inventory.csv` for the current recovery register.
 
 ## Local preview
 
