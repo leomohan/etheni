@@ -1,12 +1,12 @@
-# e-Theni Local Article Editor
+# e-Theni Local Content Editor
 
-This is a private local helper. It is **not** intended to be committed to GitHub or deployed to Cloudflare Pages.
+A private local helper for editing existing e-Theni entries and adding new writing to the correct website section. It is **not** part of the public website and must not be committed or deployed.
 
-## Install
+## Install and run
 
-1. Unzip these two files into the root of your local `etheni` repository, beside `index.html`.
-2. Confirm the project contains `data/articles.json` and `data/recovery-inventory.csv`.
-3. Open Terminal and run:
+1. Extract `build.py`, `editor.html`, and this README into the root of your local `etheni` repository, beside `index.html`.
+2. Confirm that `data/articles.json` exists.
+3. In Terminal, run:
 
    ```bash
    cd /Documents/Github/etheni
@@ -14,21 +14,23 @@ This is a private local helper. It is **not** intended to be committed to GitHub
    ```
 
 4. Open <http://127.0.0.1:8765> in your browser.
-5. Select an article, paste its complete text, check the title/byline/source URL and recovery status, then click **Save to project files**.
 
-## What it updates
+## Add a new article
 
-- `data/articles.json`: the selected record's text, title, author, category, source URL, status and optional recovery note.
-- `data/recovery-inventory.csv`: matching source row, using the source URL. If no matching row exists, it adds one.
+1. Select **+ புதிய படைப்பு**.
+2. Enter the title, author, section, and full text. Source URL and private editor note are optional.
+3. Click **புதிய படைப்பைச் சேர்க்கவும்**.
 
-The editor does not create article HTML pages; the existing site reads from `articles.json`.
+The editor adds a new record to `data/articles.json` with its chosen category. It will appear automatically in that section of the website after the updated catalogue is deployed. New writing is not added to the historical recovery inventory.
+
+## Edit an existing article
+
+Choose **இருப்பதைத் திருத்து**, select an entry, make changes, and save. For historical entries with a matching source URL, the editor also updates the matching row in `data/recovery-inventory.csv`.
 
 ## Backups and safety
 
-Before every save, the tool copies the current JSON and CSV to:
+Before saving, timestamped backups are written outside the repository to:
 
 `~/.etheni-editor-backups/etheni/`
 
-The local server binds only to `127.0.0.1`, so it is not exposed to your network. Stop it with Ctrl+C.
-
-Keep `build.py`, `editor.html` and this README outside Git commits. They are workflow utilities, not website files. If they are copied into the repository root, do not run `git add .`; stage only the website files you intend to commit.
+The server binds only to `127.0.0.1` and is not exposed to your network. Stop it with Ctrl+C. Keep these three utility files out of Git commits. Stage only the website files you intend to publish.
