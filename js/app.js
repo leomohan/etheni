@@ -1,5 +1,5 @@
 
-const categoryNames = {stories:'கதை',essays:'கட்டுரை',poetry:'கவிதை',film:'திரைப்பட விமர்சனம்',spirituality:'ஆன்மிகம்',novels:'நாவல்கள்',literature:'இலக்கியம்',memories:'நினைவுகள்'};
+const categoryNames = {stories:'கதை',essays:'கட்டுரை',poetry:'கவிதை',film:'திரைப்பட விமர்சனம்',spirituality:'ஆன்மிகம்',novels:'புதினங்கள்',literature:'இலக்கியம்',memories:'நினைவுகள்'};
 const params = new URLSearchParams(location.search);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 async function loadArticles(){const r=await fetch('data/articles.json');if(!r.ok)throw new Error('படைப்புகளை ஏற்ற முடியவில்லை');return r.json();}
